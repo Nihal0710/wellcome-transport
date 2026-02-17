@@ -53,20 +53,20 @@ export default function ContactForm() {
     {
       icon: Phone,
       title: 'Phone',
-      details: '+91-XXXXXXXXXX',
-      href: 'tel:+91-XXXXXXXXXX',
+      details: '+91-7509778014',
+      href: 'tel:+91-7509778014',
     },
     {
       icon: Mail,
       title: 'Email',
-      details: 'info@wellcometransport.com',
-      href: 'mailto:info@wellcometransport.com',
+      details: 'wellcometransportindore@gmail.com',
+      href: 'mailto:wellcometransportindore@gmail.com',
     },
     {
       icon: MessageCircle,
       title: 'WhatsApp',
       details: 'Chat with us',
-      href: 'https://wa.me/91XXXXXXXXXX',
+      href: 'https://wa.me/917509778014',
     },
   ]
 
@@ -215,7 +215,7 @@ export default function ContactForm() {
                   <Send size={16} />
                 </button>
                 <a
-                  href="https://wa.me/91XXXXXXXXXX"
+                  href="https://wa.me/917509778014"
                   className="flex-1 px-8 py-3 border-2 border-accent text-accent rounded-lg hover:bg-accent hover:text-background transition-all font-montserrat font-semibold flex items-center justify-center gap-2"
                 >
                   <MessageCircle size={16} />

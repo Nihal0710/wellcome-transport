@@ -59,7 +59,7 @@ export default function Navbar() {
           {/* CTA Buttons */}
           <div className="hidden md:flex items-center gap-3">
             <a
-              href="tel:+91-XXXXXXXXXX"
+              href="tel:+91-7509778014"
               className="flex items-center gap-2 px-4 py-2 rounded-lg border-2 border-accent text-accent hover:bg-accent hover:text-background transition-all text-sm font-montserrat font-semibold"
             >
               <Phone size={16} />
@@ -97,7 +97,7 @@ export default function Navbar() {
                 </a>
               ))}
               <a
-                href="tel:+91-XXXXXXXXXX"
+                href="tel:+91-7509778014"
                 className="block px-3 py-2 rounded-md bg-accent text-background font-montserrat font-semibold mt-4"
               >
                 Call Now

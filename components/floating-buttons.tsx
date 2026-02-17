@@ -17,13 +17,13 @@ export default function FloatingButtons() {
     {
       icon: Phone,
       label: 'Call',
-      href: 'tel:+91-XXXXXXXXXX',
+      href: 'tel:+91-7509778014',
       color: 'bg-blue-600 hover:bg-blue-700',
     },
     {
       icon: MessageCircle,
       label: 'WhatsApp',
-      href: 'https://wa.me/91XXXXXXXXXX',
+      href: 'https://wa.me/917509778014',
       color: 'bg-green-600 hover:bg-green-700',
       target: '_blank',
     },

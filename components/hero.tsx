@@ -63,7 +63,7 @@ export default function Hero() {
                 Get Quote
               </a>
               <a
-                href="tel:+91-XXXXXXXXXX"
+                href="tel:+91-7509778014"
                 className="inline-flex items-center justify-center gap-3 px-8 py-4 border-2 border-accent text-accent rounded-lg hover:bg-accent hover:text-background transition-all font-montserrat font-semibold text-lg"
               >
                 <Phone size={20} />

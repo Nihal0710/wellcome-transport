@@ -39,14 +39,14 @@ export default function CTAFinal() {
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="tel:+91-XXXXXXXXXX"
+              href="tel:+91-7509778014"
               className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-accent text-background rounded-lg hover:bg-white hover:shadow-[0_0_40px_rgba(212,175,55,0.6)] transition-all font-montserrat font-bold text-lg"
             >
               <Phone size={20} />
               Call Now
             </a>
             <a
-              href="https://wa.me/91XXXXXXXXXX"
+              href="https://wa.me/917509778014"
               className="inline-flex items-center justify-center gap-3 px-8 py-4 border-2 border-accent text-accent rounded-lg hover:bg-accent hover:text-background transition-all font-montserrat font-bold text-lg"
             >
               <MessageCircle size={20} />
